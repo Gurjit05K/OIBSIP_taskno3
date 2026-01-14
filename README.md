@@ -2,8 +2,6 @@
 
 A responsive and interactive tribute page dedicated to the memory of Sushant Singh Rajput, the talented Indian actor.
 
-![Tribute Page Preview](https://via.placeholder.com/800x450/1a1a2e/ffffff?text=Sushant+Singh+Rajput+Tribute+Page)
-
 ## Features
 
 - **Modern Design**: Clean, contemporary layout with gradient backgrounds and card-based components
